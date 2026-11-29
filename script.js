@@ -20,7 +20,7 @@ function openAroLinks() {
     const freshKey = generateSecretKey();
     localStorage.setItem("expected_app_key", freshKey);
 
-    const targetUrl = "https://parmar-key.madxrohitbihar-1ce.workers.dev/" + freshKey;
+    const targetUrl = "https://vidyagream.github.io/VIDYAGRAM-KEYY/" + freshKey;
     const apiUrl = `https://arolinks.com/api?api=${apiToken}&url=${encodeURIComponent(targetUrl)}`;
 
     const msgDiv = document.getElementById("status-msg");
