@@ -2,12 +2,12 @@
 (function() {
     const expiryTime = localStorage.getItem("app_expiry_time");
     if (expiryTime && new Date().getTime() < parseInt(expiryTime)) {
-        window.location.href = "https://modeduzone.netlify.app/";
+        window.location.href = "https://madx-vidyagram.ai.studio/";
     }
 })();
 
 function generateSecretKey() {
-    const chars = '828c34db80ec53e94e7174f5f52e0b274a38ab2d';
+    const chars = '0aa19e644db340e405f3b7654cdc70f70d705966';
     let middlePart = '';
     for (let i = 0; i < 20; i++) {
         middlePart += chars.charAt(Math.floor(Math.random() * chars.length));
@@ -20,7 +20,7 @@ function openAroLinks() {
     const freshKey = generateSecretKey();
     localStorage.setItem("expected_app_key", freshKey);
 
-    const targetUrl = "https://madxrohitbihar-app.github.io/Parmar-key/?key=" + freshKey;
+    const targetUrl = "https://parmar-key.madxrohitbihar-1ce.workers.dev/" + freshKey;
     const apiUrl = `https://arolinks.com/api?api=${apiToken}&url=${encodeURIComponent(targetUrl)}`;
 
     const msgDiv = document.getElementById("status-msg");
